@@ -8,13 +8,13 @@
 </head>
 <body>
 <h1>Privacy Policy for DripDeck</h1>
-<p><em>Last updated: December 30, 2026</em></p>
+<p><em>Last updated: December 31, 2026</em></p>
 <p>This Privacy Policy explains what information the DripDeck app ("DripDeck", "we", "our", or "us") uses, where it goes, and the choices you have.</p>
 <p><strong>In short</strong></p>
 <ul>
 <li>Your closet and saved outfits are stored online in your account. Your pose photos, profile photo and calendar events stay on your iPhone, except as described below.</li>
 <li>When you use virtual try-on, your pose photo and the photos of the clothes you're trying on are sent to services hosted by Hugging Face.</li>
-<li>When you add a clothing item or ask for outfit ideas, information about your clothes is sent to Google Gemini.</li>
+<li>When you add a clothing item, chat in Fit Pick or ask for outfit ideas, information about your clothes is sent to Google Gemini.</li>
 <li>We don't sell your data, show ads, or track you across other apps and websites.</li>
 </ul>
 <hr>
@@ -23,7 +23,7 @@
 <p><strong>Closet and outfits.</strong> Photos of your clothing, and the details saved with them: name, category, style, occasions, seasons, size, notes and favorites. We also save the outfits you create and a picture of each outfit's layout.</p>
 <p><strong>Pose photos.</strong> Full-body photos you add for virtual try-on. They are saved only on your iPhone, and leave it only when you use try-on (see section 3).</p>
 <p><strong>Profile.</strong> Your display name, profile photo and gender choice, if you add them. These are saved only on your iPhone.</p>
-<p><strong>Location.</strong> If you allow it, your location is sent to Apple Weather to get the local forecast. We don't save it.</p>
+<p><strong>Location.</strong> If you allow it, your location is sent to Apple Weather to get the local forecast. We don't save your location. The forecast is kept on your iPhone so outfit ideas can use it.</p>
 <p><strong>Calendar.</strong> If you allow it, DripDeck reads your upcoming events so you can plan outfits for them. Your events and outfit plans stay on your iPhone.</p>
 <p><strong>Camera and photo library.</strong> Used only when you take or choose a photo, or save a finished look to Photos.</p>
 <hr>
@@ -53,12 +53,12 @@
 <hr>
 <h2>4. Clothing Recognition and Outfit Ideas (Google Gemini)</h2>
 <ul>
-<li><strong>When you add a clothing item,</strong> its photo is sent to Google Gemini to suggest a name, category, style and occasions. DripDeck first tries to remove the background on your iPhone. If it can't, the original photo is sent.</li>
-<li><strong>When you ask for outfit ideas,</strong> DripDeck sends the names and details of the clothes in your closet, the occasions and styles you picked, the current season, and anything you typed in your request. Photos are not sent for this.</li>
+<li><strong>When you add a clothing item,</strong> its photo is sent to Google Gemini to suggest a name, category, style, occasions and seasons. DripDeck first tries to remove the background on your iPhone. If it can't, the original photo is sent.</li>
+<li><strong>When you chat in Fit Pick or ask for outfit ideas,</strong> DripDeck sends the names and details of the clothes in your closet, their main colors, whether you chose men's or women's clothes, the date and time, the local forecast (not your location), and what you and the stylist wrote in that chat. Photos are not sent for this.</li>
 </ul>
-<p>These requests pass through our server on Supabase, which checks that you're signed in and doesn't save them.</p>
+<p>These requests pass through our server on Supabase, which checks that you're signed in and doesn't save them. DripDeck doesn't save your chats either: they're gone when you close the app or start a new one.</p>
 <p>DripDeck asks for your permission before it first uses Gemini, and you can turn it off at any time in <strong>Profile &gt; Privacy</strong>. Without it, your iPhone sorts the clothes you add.</p>
-<p>Your pose photos, name and email address are not sent to Gemini. Please avoid including personal details in item names or outfit requests.</p>
+<p>Your pose photos, name and email address are not sent to Gemini. Please avoid including personal details in item names or chats.</p>
 <p>Google handles this information under its <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a> and <a href="https://policies.google.com/privacy">Privacy Policy</a>. Depending on the type of service used, those terms may allow Google to use it to improve its products, and to have people review it.</p>
 <hr>
 <h2>5. Other Services We Use</h2>
